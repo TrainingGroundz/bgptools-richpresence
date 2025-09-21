@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "BGP.tools Rich Presence",
+  "version": "1.0",
+  "author": "mathe.us",
+  "homepage_url": "https://discord.com/users/313400012199690253",
+  "description": "Sends BGP.tools URLs to a local server for Discord Rich Presence.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://bgp.tools/*",
+    "http://127.0.0.1:5000/"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
